@@ -1,0 +1,17 @@
+# IDE
+.idea/
+.vscode/
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
